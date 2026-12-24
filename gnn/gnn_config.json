@@ -1,0 +1,55 @@
+{
+  "graph_col": "sample_graph_id",
+  "node_id_col": "node_id",
+  "src_col": "origem",
+  "dst_col": "destino",
+  "node_cont": [
+    "VL_RENDA_MEDIA_FAM",
+    "QT_COMODOS_DOMIC_FAM",
+    "QT_COMODOS_DORMITORIO_FAM",
+    "QT_FAMILIAS_DOMIC_FAM",
+    "VL_DESP_ENERGIA_FAM",
+    "VL_DESP_AGUA_ESGOTO_FAM",
+    "VL_DESP_ALIMENTACAO_FAM",
+    "VL_DESP_TRANSPOR_FAM",
+    "VL_DESP_ALUGUEL_FAM",
+    "tt_despesas",
+    "pct_aluguel_despesas",
+    "dist_data_mediana"
+  ],
+  "node_cat": [
+    "CO_BANHEIRO_DOMIC_FAM",
+    "CO_DESTINO_LIXO_DOMIC_FAM",
+    "CO_ILUMINACAO_DOMIC_FAM"
+  ],
+  "edge_cont": [
+    "distancia_tempo",
+    "distancia"
+  ],
+  "edge_cat": [
+  ],
+  "targets": [
+    "edge_label",
+    "in_base_cluster"
+  ],
+  "undirected": true,
+  "hidden": 128,
+  "emb_dim": 16,
+  "layers": 3,
+  "dropout": 0.2,
+  "mode": "auto",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "epochs": 200,
+  "patience": 20,
+  "batch_graphs": 32,
+  "batch_edges": 1024,
+  "num_neighbors": [
+    15,
+    10,
+    10
+  ],
+  "val_frac": 0.15,
+  "test_frac": 0.15,
+  "seed": 0
+}
